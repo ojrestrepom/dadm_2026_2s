@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Reto 12</string>
+    <string name="google_web_client_id" translatable="false">459757126446-djdrd08n7tmj3r164gges45hiamh1hcb.apps.googleusercontent.com</string>
+    <string name="sign_in_title">Inicio de sesión</string>
+    <string name="sign_in_description">Elige tu cuenta de Google para continuar.</string>
+    <string name="sign_in_button">Continuar con Google</string>
+    <string name="sign_in_loading">Conectando con Google…</string>
+    <string name="sign_in_canceled">Cancelaste el inicio de sesión. Puedes volver a intentarlo.</string>
+    <string name="sign_in_failed">No se pudo iniciar sesión con Google. Vuelve a intentarlo.</string>
+    <string name="sign_in_success_title">Conexión exitosa</string>
+    <string name="sign_in_success">La conexión con Google fue exitosa. Has iniciado sesión con la cuenta que aparece arriba.</string>
+    <string name="profile_photo">Foto de perfil</string>
+</resources>
