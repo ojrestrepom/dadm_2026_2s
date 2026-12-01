@@ -2,7 +2,7 @@
 
 Repositorio académico de los retos prácticos del curso **Desarrollo de Aplicaciones para Dispositivos Móviles**, de la **Universidad Nacional de Colombia**.
 
-Aquí se organiza el código fuente de las aplicaciones Android desarrolladas para explorar interfaces gráficas, lógica de juego, persistencia de datos, servicios en la nube, ubicación geográfica, consumo de APIs e integración con inteligencia artificial generativa.
+Aquí se organiza el código fuente de las aplicaciones Android desarrolladas para explorar interfaces gráficas, lógica de juego, persistencia de datos, servicios en la nube, ubicación geográfica, consumo de APIs, integración con inteligencia artificial generativa y autenticación delegada.
 
 ## Organización del repositorio
 
@@ -23,6 +23,7 @@ Cada reto se encuentra en una carpeta independiente, identificada con el formato
 | [Reto 9](./Reto_9) | **GPS y mapas** | Aplicación basada en la ubicación del dispositivo que presenta puntos de interés cercanos sobre un mapa, con un radio de búsqueda configurable. |
 | [Reto 10](./Reto_10) | **Consumo de servicios web** | Aplicación Android que consulta una API web, envía parámetros de búsqueda, procesa respuestas JSON y muestra los resultados en una interfaz gráfica. |
 | [Reto 11](./Reto_11) | **Inteligencia artificial generativa** | Integración de una aplicación Android con un modelo de IA generativa para funcionalidades como conversación, generación de texto o generación de imágenes. |
+| [Reto 12](./Reto_12) | **Autenticación delegada** | Aplicación Android que integra el inicio de sesión con Google mediante OAuth 2.0 y Credential Manager, delegando la autenticación al proveedor externo sin almacenar contraseñas y mostrando el resultado del proceso de autenticación. |
 
 ## Tecnologías y conceptos abordados
 
@@ -33,7 +34,8 @@ Cada reto se encuentra en una carpeta independiente, identificada con el formato
 - Comunicación entre dispositivos y servicios en la nube, incluido **Firebase**.
 - Geolocalización, mapas, solicitudes HTTP y procesamiento de **JSON**.
 - Integración de servicios de **inteligencia artificial generativa**.
-
+- Autenticación delegada mediante **OAuth 2.0**, **Google Identity** y **Credential Manager**.
+  
 Las tecnologías específicas pueden variar entre retos, según la solución implementada.
 
 ## Cómo explorar los proyectos
@@ -47,6 +49,6 @@ Las tecnologías específicas pueden variar entre retos, según la solución imp
 
 ## Contexto académico
 
-Los retos 3 a 6 siguen una secuencia de ampliaciones del juego *Tic-Tac-Toe*, a partir de material didáctico de **Frank McCown (Harding University)**. Los retos posteriores abordan integración en la nube, bases de datos, localización, servicios web e inteligencia artificial, de acuerdo con las guías del curso.
+Los retos 3 a 6 siguen una secuencia de ampliaciones del juego *Tic-Tac-Toe*, a partir de material didáctico de **Frank McCown (Harding University)**. Los retos posteriores abordan integración en la nube, bases de datos, localización, servicios web, inteligencia artificial y autenticación delegada, de acuerdo con las guías del curso.
 
 Este repositorio tiene fines **académicos y de aprendizaje**. Las descripciones anteriores resumen los objetivos de las guías; el código de cada carpeta permite consultar la implementación correspondiente.
